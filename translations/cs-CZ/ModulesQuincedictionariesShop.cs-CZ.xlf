@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="cs-CZ" datatype="plaintext" original="ModulesQuincedictionariesShop">
+    <body>
+      <trans-unit id="quince.dictionaries.shop.pages">
+        <source>Table pages</source>
+        <target>Stránky tabulky</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.yes">
+        <source>Yes</source>
+        <target>Ano</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.no">
+        <source>No</source>
+        <target>Ne</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.search">
+        <source>Search the table</source>
+        <target>Hledat v tabulce</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.clear">
+        <source>Clear search</source>
+        <target>Vymazat hledání</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.count_of">
+        <source>%name%: %shown% of %total%</source>
+        <target>%name%: %shown% z %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.empty">
+        <source>No entries match “%query%”.</source>
+        <target>Výrazu „%query%“ neodpovídají žádné záznamy.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

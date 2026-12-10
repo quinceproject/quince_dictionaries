@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="uk-UA" datatype="plaintext" original="ModulesQuincedictionariesAdmin">
+    <body>
+      <trans-unit id="quince.dictionaries.name">
+        <source>Quince Dictionaries</source>
+        <target>Quince Dictionaries</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.desc">
+        <source>Catalogue dictionaries sent through the Admin API: vehicle fitment, OEM numbers, engine codes. Shows them on the product page. Requires Quince Engine.</source>
+        <target>Каталожні довідники, що надсилаються через Admin API: сумісність з транспортними засобами, номери OEM, коди двигунів. Показує їх на сторінці товару. Потрібен Quince Engine.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.uninstall">
+        <source>Uninstalling deletes the dictionaries and their links to products. They come back when the sending system sends them again.</source>
+        <target>Видалення модуля стирає довідники та їхні зв'язки з товарами. Вони повернуться, коли система, яка їх надсилає, надішле їх знову.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.label">
+        <source>Dictionaries</source>
+        <target>Довідники</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Недійсний токен безпеки, спробуйте ще раз.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.settings_saved">
+        <source>Settings saved.</source>
+        <target>Налаштування збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.rematched">
+        <source>Links matched to products by SKU again.</source>
+        <target>Зв'язки повторно зіставлено з товарами за SKU.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.intro">
+        <source>Dictionaries describe products with data kept outside the shop: vehicle fitment, OEM numbers, engine codes. The structure and the entries are sent to the shop through the API, and the shop shows them on the product page.</source>
+        <target>Довідники описують товари даними, що зберігаються поза магазином: сумісність з транспортними засобами, номери OEM, коди двигунів. Структура та записи надходять до магазину через API, а магазин показує їх на сторінці товару.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.save_changes">
+        <source>Save changes</source>
+        <target>Зберегти зміни</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.list_title">
+        <source>Dictionaries in this shop</source>
+        <target>Довідники в цьому магазині</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.list_desc">
+        <source>What has been received through the API and when.</source>
+        <target>Що надійшло через API і коли.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.rematch">
+        <source>Match links to products by SKU</source>
+        <target>Зіставити зв'язки з товарами за SKU</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.empty">
+        <source>No dictionary yet. A dictionary appears here once it is sent to the shop through the API.</source>
+        <target>Ще немає жодного довідника. Довідник з'явиться тут, коли його буде надіслано до магазину через API.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.dictionary">
+        <source>Dictionary</source>
+        <target>Довідник</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.levels">
+        <source>Levels</source>
+        <target>Рівні</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.entries">
+        <source>Entries</source>
+        <target>Записи</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.links">
+        <source>Links to products</source>
+        <target>Зв'язки з товарами</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.last_received">
+        <source>Last received</source>
+        <target>Останнє отримання</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.manual">
+        <source>entered in the shop</source>
+        <target>введено в магазині</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.sync.entries">
+        <source>entries</source>
+        <target>записи</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.sync.links">
+        <source>links</source>
+        <target>зв'язки</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.never">
+        <source>never</source>
+        <target>ніколи</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.front_title">
+        <source>What the customer sees</source>
+        <target>Що бачить клієнт</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.front_desc">
+        <source>Every link carries a role: what it means that this product is tied to this entry. Each role is a separate table on the product page.</source>
+        <target>Кожен зв'язок має роль: вона означає, що саме цей товар пов'язаний із цим записом. Кожна роль — це окрема таблиця на сторінці товару.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.roles_empty">
+        <source>Roles appear together with the links, so there is nothing to set yet.</source>
+        <target>Ролі з'являються разом зі зв'язками, тому поки що нічого налаштовувати.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.roles_label">
+        <source>Roles shown on the product page</source>
+        <target>Ролі, що показуються на сторінці товару</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.position_hint">
+        <source>Where the section stands on the product page is set in Product page settings.</source>
+        <target>Місце розділу на сторінці товару задається в налаштуваннях сторінки товару.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

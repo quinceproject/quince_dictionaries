@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="pt-PT" datatype="plaintext" original="ModulesQuincedictionariesShop">
+    <body>
+      <trans-unit id="quince.dictionaries.shop.pages">
+        <source>Table pages</source>
+        <target>Páginas da tabela</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.yes">
+        <source>Yes</source>
+        <target>Sim</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.no">
+        <source>No</source>
+        <target>Não</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.search">
+        <source>Search the table</source>
+        <target>Pesquisar na tabela</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.clear">
+        <source>Clear search</source>
+        <target>Limpar pesquisa</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.count_of">
+        <source>%name%: %shown% of %total%</source>
+        <target>%name%: %shown% de %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.shop.empty">
+        <source>No entries match “%query%”.</source>
+        <target>Nenhuma entrada corresponde a “%query%”.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

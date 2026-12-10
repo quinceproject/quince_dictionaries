@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="fr-FR" datatype="plaintext" original="ModulesQuincedictionariesAdmin">
+    <body>
+      <trans-unit id="quince.dictionaries.name">
+        <source>Quince Dictionaries</source>
+        <target>Quince Dictionaries</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.desc">
+        <source>Catalogue dictionaries sent through the Admin API: vehicle fitment, OEM numbers, engine codes. Shows them on the product page. Requires Quince Engine.</source>
+        <target>Dictionnaires du catalogue envoyés via l'API Admin : compatibilité véhicules, références OEM, codes moteur. Les affiche sur la page produit. Nécessite Quince Engine.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.uninstall">
+        <source>Uninstalling deletes the dictionaries and their links to products. They come back when the sending system sends them again.</source>
+        <target>La désinstallation supprime les dictionnaires et leurs liens avec les produits. Ils reviennent lorsque le système émetteur les renvoie.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.label">
+        <source>Dictionaries</source>
+        <target>Dictionnaires</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Jeton de sécurité invalide, veuillez réessayer.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.settings_saved">
+        <source>Settings saved.</source>
+        <target>Paramètres enregistrés.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.rematched">
+        <source>Links matched to products by SKU again.</source>
+        <target>Liens de nouveau associés aux produits par référence.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.intro">
+        <source>Dictionaries describe products with data kept outside the shop: vehicle fitment, OEM numbers, engine codes. The structure and the entries are sent to the shop through the API, and the shop shows them on the product page.</source>
+        <target>Les dictionnaires décrivent les produits avec des données conservées hors de la boutique : compatibilité véhicules, références OEM, codes moteur. La structure et les entrées sont envoyées à la boutique via l'API, et la boutique les affiche sur la page produit.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.save_changes">
+        <source>Save changes</source>
+        <target>Enregistrer les modifications</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.list_title">
+        <source>Dictionaries in this shop</source>
+        <target>Dictionnaires de cette boutique</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.list_desc">
+        <source>What has been received through the API and when.</source>
+        <target>Ce qui a été reçu via l'API et quand.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.rematch">
+        <source>Match links to products by SKU</source>
+        <target>Associer les liens aux produits par référence</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.empty">
+        <source>No dictionary yet. A dictionary appears here once it is sent to the shop through the API.</source>
+        <target>Aucun dictionnaire pour l'instant. Un dictionnaire apparaît ici dès qu'il est envoyé à la boutique via l'API.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.dictionary">
+        <source>Dictionary</source>
+        <target>Dictionnaire</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.levels">
+        <source>Levels</source>
+        <target>Niveaux</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.entries">
+        <source>Entries</source>
+        <target>Entrées</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.links">
+        <source>Links to products</source>
+        <target>Liens avec les produits</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.last_received">
+        <source>Last received</source>
+        <target>Dernière réception</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.manual">
+        <source>entered in the shop</source>
+        <target>saisi dans la boutique</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.sync.entries">
+        <source>entries</source>
+        <target>entrées</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.sync.links">
+        <source>links</source>
+        <target>liens</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.never">
+        <source>never</source>
+        <target>jamais</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.front_title">
+        <source>What the customer sees</source>
+        <target>Ce que voit le client</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.front_desc">
+        <source>Every link carries a role: what it means that this product is tied to this entry. Each role is a separate table on the product page.</source>
+        <target>Chaque lien porte un rôle : ce que signifie le fait que ce produit soit lié à cette entrée. Chaque rôle est un tableau distinct sur la page produit.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.roles_empty">
+        <source>Roles appear together with the links, so there is nothing to set yet.</source>
+        <target>Les rôles apparaissent avec les liens, il n'y a donc encore rien à régler.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.roles_label">
+        <source>Roles shown on the product page</source>
+        <target>Rôles affichés sur la page produit</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.position_hint">
+        <source>Where the section stands on the product page is set in Product page settings.</source>
+        <target>La position de la section sur la page produit se règle dans Paramètres de la page produit.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
