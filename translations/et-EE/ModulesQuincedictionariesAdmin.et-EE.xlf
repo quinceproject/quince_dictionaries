@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="et-EE" datatype="plaintext" original="ModulesQuincedictionariesAdmin">
+    <body>
+      <trans-unit id="quince.dictionaries.name">
+        <source>Quince Dictionaries</source>
+        <target>Quince Dictionaries</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.desc">
+        <source>Catalogue dictionaries sent through the Admin API: vehicle fitment, OEM numbers, engine codes. Shows them on the product page. Requires Quince Engine.</source>
+        <target>Kataloogi sõnastikud, mis saadetakse Admin API kaudu: sõidukite sobivus, OEM-numbrid, mootorikoodid. Näitab neid tootelehel. Vajab Quince Engine'i.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.uninstall">
+        <source>Uninstalling deletes the dictionaries and their links to products. They come back when the sending system sends them again.</source>
+        <target>Desinstallimine kustutab sõnastikud ja nende seosed toodetega. Need tulevad tagasi, kui saatev süsteem need uuesti saadab.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.label">
+        <source>Dictionaries</source>
+        <target>Sõnastikud</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Kehtetu turvatõend, proovige uuesti.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.settings_saved">
+        <source>Settings saved.</source>
+        <target>Seaded salvestatud.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.rematched">
+        <source>Links matched to products by SKU again.</source>
+        <target>Seosed on toodetega uuesti SKU järgi seotud.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.intro">
+        <source>Dictionaries describe products with data kept outside the shop: vehicle fitment, OEM numbers, engine codes. The structure and the entries are sent to the shop through the API, and the shop shows them on the product page.</source>
+        <target>Sõnastikud kirjeldavad tooteid andmetega, mida hoitakse väljaspool poodi: sõidukite sobivus, OEM-numbrid, mootorikoodid. Struktuur ja kirjed saadetakse poodi API kaudu ning pood näitab neid tootelehel.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.save_changes">
+        <source>Save changes</source>
+        <target>Salvesta muudatused</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.list_title">
+        <source>Dictionaries in this shop</source>
+        <target>Sõnastikud selles poes</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.list_desc">
+        <source>What has been received through the API and when.</source>
+        <target>Mis on API kaudu vastu võetud ja millal.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.rematch">
+        <source>Match links to products by SKU</source>
+        <target>Seo seosed toodetega SKU järgi</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.empty">
+        <source>No dictionary yet. A dictionary appears here once it is sent to the shop through the API.</source>
+        <target>Sõnastikke veel pole. Sõnastik ilmub siia, kui see saadetakse poodi API kaudu.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.dictionary">
+        <source>Dictionary</source>
+        <target>Sõnastik</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.levels">
+        <source>Levels</source>
+        <target>Tasemed</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.entries">
+        <source>Entries</source>
+        <target>Kirjed</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.links">
+        <source>Links to products</source>
+        <target>Seosed toodetega</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.col.last_received">
+        <source>Last received</source>
+        <target>Viimati vastu võetud</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.manual">
+        <source>entered in the shop</source>
+        <target>sisestatud poes</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.sync.entries">
+        <source>entries</source>
+        <target>kirjet</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.sync.links">
+        <source>links</source>
+        <target>seost</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.never">
+        <source>never</source>
+        <target>mitte kunagi</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.front_title">
+        <source>What the customer sees</source>
+        <target>Mida klient näeb</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.front_desc">
+        <source>Every link carries a role: what it means that this product is tied to this entry. Each role is a separate table on the product page.</source>
+        <target>Igal seosel on roll: mida tähendab, et see toode on selle kirjega seotud. Iga roll on tootelehel eraldi tabel.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.roles_empty">
+        <source>Roles appear together with the links, so there is nothing to set yet.</source>
+        <target>Rollid ilmuvad koos seostega, seega pole veel midagi seadistada.</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.roles_label">
+        <source>Roles shown on the product page</source>
+        <target>Tootelehel näidatavad rollid</target>
+      </trans-unit>
+      <trans-unit id="quince.dictionaries.position_hint">
+        <source>Where the section stands on the product page is set in Product page settings.</source>
+        <target>Jaotise asukoht tootelehel määratakse tootelehe seadetes.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

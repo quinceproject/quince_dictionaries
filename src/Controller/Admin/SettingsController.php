@@ -67,7 +67,7 @@ class SettingsController extends QuinceController
                 'roles' => $this->roles(),
                 'rolesOff' => $this->settings->rolesOff(),
                 'roleNames' => $this->roleNames(),
-                'layoutTitle' => 'Dictionaries',
+                'layoutTitle' => $this->trans('Dictionaries', self::DOMENA),
                 'layoutTitleDomain' => self::DOMENA,
                 'quinceRoute' => 'quince_dictionaries',
                 'quinceNavRoute' => 'quince_dictionaries',
